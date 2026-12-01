@@ -1,0 +1,41 @@
+
+uieffect_16.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/banz_bg
+  rotate: false
+  xy: 2, 360
+  size: 452, 94
+  orig: 477, 96
+  offset: 24, 2
+  index: -1
+images/glow_line
+  rotate: false
+  xy: 2, 166
+  size: 240, 135
+  orig: 240, 135
+  offset: 0, 0
+  index: -1
+images/glow_line_reblack
+  rotate: false
+  xy: 2, 303
+  size: 336, 55
+  orig: 342, 55
+  offset: 0, 0
+  index: -1
+images/zhanl_1
+  rotate: true
+  xy: 244, 182
+  size: 119, 64
+  orig: 119, 64
+  offset: 0, 0
+  index: -1
+images/zhanl_2
+  rotate: false
+  xy: 2, 99
+  size: 119, 65
+  orig: 122, 68
+  offset: 1, 2
+  index: -1

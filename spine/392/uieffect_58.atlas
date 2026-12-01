@@ -1,0 +1,48 @@
+
+uieffect_58.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/banz_bg
+  rotate: false
+  xy: 338, 127
+  size: 234, 126
+  orig: 234, 126
+  offset: 0, 0
+  index: -1
+images/banz_bg2
+  rotate: false
+  xy: 574, 145
+  size: 225, 108
+  orig: 234, 126
+  offset: 9, 0
+  index: -1
+images/glow_line
+  rotate: false
+  xy: 0, 61
+  size: 240, 135
+  orig: 240, 135
+  offset: 0, 0
+  index: -1
+images/glow_line_reblack
+  rotate: false
+  xy: 0, 198
+  size: 336, 55
+  orig: 342, 55
+  offset: 0, 0
+  index: -1
+images/zhanl_1
+  rotate: false
+  xy: 0, 0
+  size: 143, 59
+  orig: 143, 59
+  offset: 0, 0
+  index: -1
+images/zhanl_2
+  rotate: false
+  xy: 801, 194
+  size: 142, 59
+  orig: 142, 59
+  offset: 0, 0
+  index: -1

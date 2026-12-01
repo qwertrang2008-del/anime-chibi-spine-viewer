@@ -1,0 +1,195 @@
+
+uieffect_89.png
+size: 2048,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+kuang
+  rotate: false
+  xy: 0, 299
+  size: 239, 203
+  orig: 241, 205
+  offset: 1, 1
+  index: -1
+lih_pai
+  rotate: true
+  xy: 1091, 296
+  size: 78, 74
+  orig: 78, 74
+  offset: 0, 0
+  index: -1
+partical_bg_0000
+  rotate: true
+  xy: 241, 32
+  size: 107, 129
+  orig: 256, 256
+  offset: 72, 61
+  index: -1
+partical_bg_0001
+  rotate: true
+  xy: 1918, 399
+  size: 103, 128
+  orig: 256, 256
+  offset: 73, 64
+  index: -1
+partical_bg_0002
+  rotate: true
+  xy: 1660, 384
+  size: 118, 128
+  orig: 256, 256
+  offset: 74, 66
+  index: -1
+partical_bg_0003
+  rotate: false
+  xy: 971, 376
+  size: 143, 126
+  orig: 256, 256
+  offset: 47, 69
+  index: -1
+partical_bg_0004
+  rotate: false
+  xy: 1116, 377
+  size: 138, 125
+  orig: 256, 256
+  offset: 49, 72
+  index: -1
+partical_bg_0005
+  rotate: false
+  xy: 1256, 388
+  size: 137, 114
+  orig: 256, 256
+  offset: 51, 75
+  index: -1
+partical_bg_0006
+  rotate: false
+  xy: 1395, 387
+  size: 132, 115
+  orig: 256, 256
+  offset: 54, 77
+  index: -1
+partical_bg_0007
+  rotate: false
+  xy: 1529, 387
+  size: 129, 115
+  orig: 256, 256
+  offset: 56, 80
+  index: -1
+partical_bg_0008
+  rotate: false
+  xy: 1790, 386
+  size: 126, 116
+  orig: 256, 256
+  offset: 58, 82
+  index: -1
+partical_bg_0009
+  rotate: false
+  xy: 372, 24
+  size: 121, 115
+  orig: 256, 256
+  offset: 61, 86
+  index: -1
+partical_bg_0010
+  rotate: false
+  xy: 971, 258
+  size: 118, 116
+  orig: 256, 256
+  offset: 63, 88
+  index: -1
+partical_bg_0011
+  rotate: false
+  xy: 437, 147
+  size: 114, 116
+  orig: 256, 256
+  offset: 66, 91
+  index: -1
+partical_bg_0012
+  rotate: false
+  xy: 553, 147
+  size: 110, 116
+  orig: 256, 256
+  offset: 68, 93
+  index: -1
+partical_bg_0013
+  rotate: false
+  xy: 601, 29
+  size: 107, 116
+  orig: 256, 256
+  offset: 70, 96
+  index: -1
+partical_bg_0014
+  rotate: false
+  xy: 495, 28
+  size: 104, 117
+  orig: 256, 256
+  offset: 72, 98
+  index: -1
+partical_bg_0015
+  rotate: true
+  xy: 0, 0
+  size: 92, 118
+  orig: 256, 256
+  offset: 83, 100
+  index: -1
+partical_bg_0016
+  rotate: true
+  xy: 120, 17
+  size: 75, 117
+  orig: 256, 256
+  offset: 98, 103
+  index: -1
+partical_bg_0017
+  rotate: true
+  xy: 443, 265
+  size: 72, 118
+  orig: 256, 256
+  offset: 100, 105
+  index: -1
+partical_bg_0018
+  rotate: false
+  xy: 1256, 385
+  size: 2, 1
+  orig: 256, 256
+  offset: 101, 108
+  index: -1
+texiao2
+  rotate: false
+  xy: 0, 94
+  size: 239, 203
+  orig: 239, 203
+  offset: 0, 0
+  index: -1
+texiao3
+  rotate: false
+  xy: 241, 307
+  size: 200, 195
+  orig: 200, 195
+  offset: 0, 0
+  index: -1
+力量
+  rotate: false
+  xy: 639, 338
+  size: 164, 164
+  orig: 164, 164
+  offset: 0, 0
+  index: -1
+图层 0
+  rotate: false
+  xy: 443, 339
+  size: 194, 163
+  orig: 194, 164
+  offset: 0, 0
+  index: -1
+法
+  rotate: false
+  xy: 241, 141
+  size: 194, 164
+  orig: 194, 164
+  offset: 0, 0
+  index: -1
+科学
+  rotate: false
+  xy: 805, 338
+  size: 164, 164
+  orig: 164, 164
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,90 @@
+
+uieffect_78.png
+size: 427,427
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/3
+  rotate: false
+  xy: 2, 290
+  size: 413, 135
+  orig: 413, 135
+  offset: 0, 0
+  index: -1
+images/glow_line
+  rotate: false
+  xy: 2, 153
+  size: 240, 135
+  orig: 240, 135
+  offset: 0, 0
+  index: -1
+images/parti_1
+  rotate: false
+  xy: 2, 9
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+images/parti_2
+  rotate: false
+  xy: 68, 9
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+images/parti_3
+  rotate: false
+  xy: 134, 9
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+images/saoling_03
+  rotate: false
+  xy: 2, 75
+  size: 215, 76
+  orig: 360, 640
+  offset: 70, 374
+  index: -1
+images/saoling_04
+  rotate: false
+  xy: 219, 59
+  size: 205, 75
+  orig: 360, 640
+  offset: 77, 374
+  index: -1
+images/saoling_05
+  rotate: false
+  xy: 244, 213
+  size: 181, 75
+  orig: 360, 640
+  offset: 101, 374
+  index: -1
+images/saoling_06
+  rotate: false
+  xy: 244, 136
+  size: 132, 75
+  orig: 360, 640
+  offset: 149, 374
+  index: -1
+images/saoling_07
+  rotate: false
+  xy: 200, 20
+  size: 77, 37
+  orig: 360, 640
+  offset: 203, 374
+  index: -1
+images/saoling_08
+  rotate: false
+  xy: 378, 176
+  size: 46, 35
+  orig: 360, 640
+  offset: 234, 374
+  index: -1
+images/saoling_09
+  rotate: false
+  xy: 219, 136
+  size: 21, 15
+  orig: 360, 640
+  offset: 258, 390
+  index: -1

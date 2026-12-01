@@ -1,0 +1,125 @@
+
+uieffect_149.png
+size: 724,724
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/caidaiFrames/caidai_01
+  rotate: false
+  xy: 567, 397
+  size: 62, 37
+  orig: 62, 37
+  offset: 0, 0
+  index: -1
+images/caidaiFrames/caidai_02
+  rotate: false
+  xy: 637, 463
+  size: 51, 49
+  orig: 51, 49
+  offset: 0, 0
+  index: -1
+images/caidaiFrames/caidai_03
+  rotate: false
+  xy: 496, 313
+  size: 43, 39
+  orig: 43, 42
+  offset: 0, 3
+  index: -1
+images/caidaiFrames/caidai_04
+  rotate: false
+  xy: 202, 199
+  size: 33, 40
+  orig: 33, 40
+  offset: 0, 0
+  index: -1
+images/caidaiFrames/caidai_05
+  rotate: false
+  xy: 567, 367
+  size: 28, 29
+  orig: 28, 29
+  offset: 0, 0
+  index: -1
+images/caidaiFrames/caidai_06
+  rotate: true
+  xy: 689, 496
+  size: 16, 34
+  orig: 16, 34
+  offset: 0, 0
+  index: -1
+images/caidaiFrames/caidai_07
+  rotate: false
+  xy: 180, 159
+  size: 20, 23
+  orig: 20, 23
+  offset: 0, 0
+  index: -1
+images/caidaiFrames/caidai_08
+  rotate: false
+  xy: 159, 63
+  size: 20, 13
+  orig: 20, 13
+  offset: 0, 0
+  index: -1
+images/caidai_1
+  rotate: false
+  xy: 1, 435
+  size: 635, 77
+  orig: 635, 77
+  offset: 0, 0
+  index: -1
+images/caidai_2
+  rotate: false
+  xy: 340, 305
+  size: 155, 47
+  orig: 155, 47
+  offset: 0, 0
+  index: -1
+images/caidai_3
+  rotate: false
+  xy: 340, 353
+  size: 226, 81
+  orig: 226, 81
+  offset: 0, 0
+  index: -1
+images/gongxi_1
+  rotate: false
+  xy: 1, 10
+  size: 157, 66
+  orig: 157, 66
+  offset: 0, 0
+  index: -1
+images/gongxi_2
+  rotate: false
+  xy: 1, 183
+  size: 200, 114
+  orig: 200, 114
+  offset: 0, 0
+  index: -1
+images/huode_1
+  rotate: false
+  xy: 202, 240
+  size: 134, 57
+  orig: 134, 57
+  offset: 0, 0
+  index: -1
+images/huode_2
+  rotate: false
+  xy: 1, 77
+  size: 178, 105
+  orig: 178, 105
+  offset: 0, 0
+  index: -1
+images/shanguang/sg_02
+  rotate: false
+  xy: 1, 513
+  size: 718, 210
+  orig: 718, 210
+  offset: 0, 0
+  index: -1
+images/zhongxinyuan
+  rotate: false
+  xy: 1, 298
+  size: 338, 136
+  orig: 338, 136
+  offset: 0, 0
+  index: -1

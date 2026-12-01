@@ -1,0 +1,251 @@
+
+seffect_700002.png
+size: 2048,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+futou_v/futou_v_0003
+  rotate: false
+  xy: 837, 2
+  size: 128, 94
+  orig: 186, 94
+  offset: 41, 0
+  index: -1
+futou_v/futou_v_0004
+  rotate: true
+  xy: 837, 98
+  size: 154, 94
+  orig: 186, 94
+  offset: 11, 0
+  index: -1
+futou_v/futou_v_0005
+  rotate: true
+  xy: 933, 140
+  size: 112, 94
+  orig: 186, 94
+  offset: 46, 0
+  index: -1
+futou_v/futou_v_0006
+  rotate: true
+  xy: 1029, 147
+  size: 105, 89
+  orig: 186, 94
+  offset: 45, 2
+  index: -1
+futou_v/futou_v_0007
+  rotate: true
+  xy: 1750, 159
+  size: 93, 87
+  orig: 186, 94
+  offset: 48, 5
+  index: -1
+futou_v/futou_v_0008
+  rotate: true
+  xy: 1661, 158
+  size: 94, 87
+  orig: 186, 94
+  offset: 45, 6
+  index: -1
+futou_v/futou_v_0009
+  rotate: true
+  xy: 1393, 154
+  size: 98, 87
+  orig: 186, 94
+  offset: 46, 4
+  index: -1
+futou_v/futou_v_0010
+  rotate: true
+  xy: 1344, 57
+  size: 95, 90
+  orig: 186, 94
+  offset: 44, 2
+  index: -1
+futou_v/futou_v_0011
+  rotate: true
+  xy: 1120, 152
+  size: 100, 91
+  orig: 186, 94
+  offset: 42, 2
+  index: -1
+futou_v/futou_v_0012
+  rotate: true
+  xy: 1062, 45
+  size: 100, 93
+  orig: 186, 94
+  offset: 43, 0
+  index: -1
+futou_v/futou_v_0013
+  rotate: true
+  xy: 967, 37
+  size: 101, 93
+  orig: 186, 94
+  offset: 41, 1
+  index: -1
+futou_v/futou_v_0014
+  rotate: true
+  xy: 1618, 61
+  size: 95, 87
+  orig: 186, 94
+  offset: 44, 5
+  index: -1
+futou_v/futou_v_0015
+  rotate: true
+  xy: 1482, 155
+  size: 97, 87
+  orig: 186, 94
+  offset: 43, 4
+  index: -1
+futou_v/futou_v_0016
+  rotate: true
+  xy: 1250, 56
+  size: 94, 92
+  orig: 186, 94
+  offset: 44, 1
+  index: -1
+futou_v/futou_v_0017
+  rotate: true
+  xy: 1436, 57
+  size: 95, 89
+  orig: 186, 94
+  offset: 44, 2
+  index: -1
+futou_v/futou_v_0018
+  rotate: true
+  xy: 1527, 59
+  size: 94, 89
+  orig: 186, 94
+  offset: 45, 4
+  index: -1
+futou_v/futou_v_0019
+  rotate: true
+  xy: 746, 68
+  size: 184, 89
+  orig: 186, 94
+  offset: 0, 4
+  index: -1
+futou_v/futou_v_0020
+  rotate: true
+  xy: 192, 66
+  size: 186, 91
+  orig: 186, 94
+  offset: 0, 3
+  index: -1
+futou_v/futou_v_0021
+  rotate: true
+  xy: 653, 71
+  size: 181, 91
+  orig: 186, 94
+  offset: 0, 2
+  index: -1
+futou_v/futou_v_0022
+  rotate: true
+  xy: 285, 66
+  size: 186, 90
+  orig: 186, 94
+  offset: 0, 2
+  index: -1
+futou_v/futou_v_0023
+  rotate: true
+  xy: 377, 66
+  size: 186, 90
+  orig: 186, 94
+  offset: 0, 2
+  index: -1
+futou_v/futou_v_0024
+  rotate: true
+  xy: 469, 66
+  size: 186, 90
+  orig: 186, 94
+  offset: 0, 2
+  index: -1
+futou_v/futou_v_0025
+  rotate: true
+  xy: 561, 66
+  size: 186, 90
+  orig: 186, 94
+  offset: 0, 2
+  index: -1
+futou_v/futou_v_0026
+  rotate: true
+  xy: 2, 66
+  size: 186, 94
+  orig: 186, 94
+  offset: 0, 0
+  index: -1
+futou_v/futou_v_0027
+  rotate: true
+  xy: 98, 66
+  size: 186, 92
+  orig: 186, 94
+  offset: 0, 1
+  index: -1
+futou_v/futou_v_0028
+  rotate: true
+  xy: 1157, 52
+  size: 98, 91
+  orig: 186, 94
+  offset: 43, 2
+  index: -1
+futou_v/futou_v_0029
+  rotate: true
+  xy: 1303, 154
+  size: 98, 88
+  orig: 186, 94
+  offset: 43, 4
+  index: -1
+futou_v/futou_v_0030
+  rotate: true
+  xy: 1213, 152
+  size: 100, 88
+  orig: 186, 94
+  offset: 41, 4
+  index: -1
+futou_v/futou_v_0031
+  rotate: true
+  xy: 1571, 158
+  size: 94, 88
+  orig: 186, 94
+  offset: 44, 4
+  index: -1
+futou_v/futou_v_0032
+  rotate: true
+  xy: 1707, 62
+  size: 94, 87
+  orig: 186, 94
+  offset: 46, 5
+  index: -1
+futou_v/futou_v_0033
+  rotate: true
+  xy: 1796, 65
+  size: 92, 86
+  orig: 186, 94
+  offset: 45, 5
+  index: -1
+futou_v/futou_v_0034
+  rotate: true
+  xy: 1839, 166
+  size: 86, 83
+  orig: 186, 94
+  offset: 49, 7
+  index: -1
+futou_v/futou_v_0035
+  rotate: false
+  xy: 1884, 85
+  size: 90, 79
+  orig: 186, 94
+  offset: 48, 9
+  index: -1
+futou_v/futou_v_0036
+  rotate: true
+  xy: 1924, 168
+  size: 84, 73
+  orig: 186, 94
+  offset: 51, 11
+  index: -1
+futou_v/futou_v_0037
+  rotate: true
+  xy: 2, 19
+  size: 45, 41
+  orig: 186, 94
+  offset: 65, 26
+  index: -1

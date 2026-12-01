@@ -1,0 +1,111 @@
+
+seffect_42510120111.png
+size: 393,393
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/baodian_00
+  rotate: true
+  xy: 2, 2
+  size: 50, 51
+  orig: 120, 130
+  offset: 35, 45
+  index: -1
+texiao/baodian_01
+  rotate: true
+  xy: 99, 14
+  size: 85, 95
+  orig: 120, 130
+  offset: 23, 21
+  index: -1
+texiao/baodian_02
+  rotate: false
+  xy: 196, 10
+  size: 91, 89
+  orig: 120, 130
+  offset: 15, 26
+  index: -1
+texiao/baodian_03
+  rotate: true
+  xy: 213, 197
+  size: 93, 80
+  orig: 120, 130
+  offset: 14, 37
+  index: -1
+texiao/baodian_04
+  rotate: true
+  xy: 204, 101
+  size: 94, 80
+  orig: 120, 130
+  offset: 14, 33
+  index: -1
+texiao/baodian_05
+  rotate: true
+  xy: 295, 195
+  size: 93, 84
+  orig: 120, 130
+  offset: 14, 29
+  index: -1
+texiao/baodian_06
+  rotate: true
+  xy: 286, 101
+  size: 92, 91
+  orig: 120, 130
+  offset: 16, 25
+  index: -1
+texiao/baodian_07
+  rotate: true
+  xy: 106, 101
+  size: 94, 96
+  orig: 120, 130
+  offset: 14, 22
+  index: -1
+texiao/baodian_08
+  rotate: true
+  xy: 110, 197
+  size: 93, 101
+  orig: 120, 130
+  offset: 11, 18
+  index: -1
+texiao/baodian_09
+  rotate: true
+  xy: 220, 293
+  size: 98, 106
+  orig: 120, 130
+  offset: 9, 15
+  index: -1
+texiao/baodian_10
+  rotate: false
+  xy: 2, 166
+  size: 102, 110
+  orig: 120, 130
+  offset: 7, 12
+  index: -1
+texiao/baodian_11
+  rotate: false
+  xy: 2, 278
+  size: 106, 113
+  orig: 120, 130
+  offset: 6, 9
+  index: -1
+texiao/baodian_12
+  rotate: false
+  xy: 110, 292
+  size: 108, 99
+  orig: 120, 130
+  offset: 5, 23
+  index: -1
+texiao/baodian_13
+  rotate: true
+  xy: 2, 54
+  size: 110, 95
+  orig: 120, 130
+  offset: 5, 21
+  index: -1
+texiao/baodian_14
+  rotate: true
+  xy: 328, 290
+  size: 101, 44
+  orig: 120, 130
+  offset: 15, 20
+  index: -1

@@ -1,0 +1,27 @@
+
+uieffect_24.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/line_glow
+  rotate: false
+  xy: 2, 146
+  size: 256, 52
+  orig: 256, 64
+  offset: 0, 7
+  index: -1
+images/uieffect_24 (1)
+  rotate: false
+  xy: 2, 257
+  size: 310, 55
+  orig: 310, 55
+  offset: 0, 0
+  index: -1
+images/uieffect_24 (2)
+  rotate: false
+  xy: 2, 200
+  size: 310, 55
+  orig: 310, 55
+  offset: 0, 0
+  index: -1

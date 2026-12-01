@@ -1,0 +1,146 @@
+
+uieffect_18.png
+size: 534,534
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/sqr_nor_0000
+  rotate: false
+  xy: 126, 103
+  size: 132, 92
+  orig: 256, 256
+  offset: 61, 94
+  index: -1
+images/sqr_nor_0019
+  rotate: false
+  xy: 126, 103
+  size: 132, 92
+  orig: 256, 256
+  offset: 61, 94
+  index: -1
+images/sqr_nor_0001
+  rotate: false
+  xy: 2, 391
+  size: 129, 141
+  orig: 256, 256
+  offset: 63, 47
+  index: -1
+images/sqr_nor_0002
+  rotate: false
+  xy: 2, 250
+  size: 126, 139
+  orig: 256, 256
+  offset: 64, 51
+  index: -1
+images/sqr_nor_0003
+  rotate: false
+  xy: 2, 112
+  size: 122, 136
+  orig: 256, 256
+  offset: 67, 55
+  index: -1
+images/sqr_nor_0004
+  rotate: true
+  xy: 130, 197
+  size: 120, 134
+  orig: 256, 256
+  offset: 68, 58
+  index: -1
+images/sqr_nor_0005
+  rotate: true
+  xy: 133, 416
+  size: 116, 143
+  orig: 256, 256
+  offset: 70, 49
+  index: -1
+images/sqr_nor_0006
+  rotate: true
+  xy: 278, 420
+  size: 112, 140
+  orig: 256, 256
+  offset: 72, 53
+  index: -1
+images/sqr_nor_0007
+  rotate: false
+  xy: 366, 219
+  size: 98, 104
+  orig: 256, 256
+  offset: 75, 65
+  index: -1
+images/sqr_nor_0008
+  rotate: false
+  xy: 420, 431
+  size: 108, 101
+  orig: 256, 256
+  offset: 76, 68
+  index: -1
+images/sqr_nor_0009
+  rotate: true
+  xy: 266, 212
+  size: 105, 98
+  orig: 256, 256
+  offset: 77, 72
+  index: -1
+images/sqr_nor_0010
+  rotate: false
+  xy: 266, 116
+  size: 103, 94
+  orig: 256, 256
+  offset: 78, 76
+  index: -1
+images/sqr_nor_0011
+  rotate: true
+  xy: 247, 2
+  size: 99, 91
+  orig: 256, 256
+  offset: 80, 80
+  index: -1
+images/sqr_nor_0012
+  rotate: false
+  xy: 371, 116
+  size: 97, 101
+  orig: 256, 256
+  offset: 81, 70
+  index: -1
+images/sqr_nor_0013
+  rotate: false
+  xy: 340, 17
+  size: 94, 97
+  orig: 256, 256
+  offset: 82, 74
+  index: -1
+images/sqr_nor_0014
+  rotate: false
+  xy: 2, 11
+  size: 122, 99
+  orig: 256, 256
+  offset: 53, 77
+  index: -1
+images/sqr_nor_0015
+  rotate: false
+  xy: 126, 6
+  size: 119, 95
+  orig: 256, 256
+  offset: 54, 81
+  index: -1
+images/sqr_nor_0016
+  rotate: false
+  xy: 278, 325
+  size: 116, 93
+  orig: 256, 256
+  offset: 56, 84
+  index: -1
+images/sqr_nor_0017
+  rotate: false
+  xy: 420, 339
+  size: 112, 90
+  orig: 256, 256
+  offset: 58, 87
+  index: -1
+images/sqr_nor_0018
+  rotate: false
+  xy: 133, 319
+  size: 135, 95
+  orig: 256, 256
+  offset: 59, 90
+  index: -1

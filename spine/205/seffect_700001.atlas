@@ -1,0 +1,111 @@
+
+seffect_700001.png
+size: 2048,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/duanpai/duanpai_0001
+  rotate: true
+  xy: 1566, 36
+  size: 84, 104
+  orig: 158, 152
+  offset: 27, 32
+  index: -1
+images/duanpai/duanpai_0003
+  rotate: true
+  xy: 878, 20
+  size: 100, 115
+  orig: 158, 152
+  offset: 26, 22
+  index: -1
+images/duanpai/duanpai_0005
+  rotate: false
+  xy: 132, 2
+  size: 127, 118
+  orig: 158, 152
+  offset: 26, 21
+  index: -1
+images/duanpai/duanpai_0007
+  rotate: true
+  xy: 759, 20
+  size: 100, 117
+  orig: 158, 152
+  offset: 27, 21
+  index: -1
+images/duanpai/duanpai_0009
+  rotate: false
+  xy: 261, 5
+  size: 130, 115
+  orig: 158, 152
+  offset: 27, 22
+  index: -1
+images/duanpai/duanpai_0011
+  rotate: true
+  xy: 995, 18
+  size: 102, 115
+  orig: 158, 152
+  offset: 26, 20
+  index: -1
+images/duanpai/duanpai_0013
+  rotate: true
+  xy: 637, 19
+  size: 101, 120
+  orig: 158, 152
+  offset: 26, 17
+  index: -1
+images/duanpai/duanpai_0015
+  rotate: true
+  xy: 1112, 18
+  size: 102, 113
+  orig: 158, 152
+  offset: 26, 21
+  index: -1
+images/duanpai/duanpai_0017
+  rotate: false
+  xy: 393, 6
+  size: 124, 114
+  orig: 158, 152
+  offset: 3, 22
+  index: -1
+images/duanpai/duanpai_0019
+  rotate: true
+  xy: 519, 9
+  size: 111, 116
+  orig: 158, 152
+  offset: 26, 22
+  index: -1
+images/duanpai/duanpai_0021
+  rotate: false
+  xy: 2, 2
+  size: 128, 118
+  orig: 158, 152
+  offset: 27, 20
+  index: -1
+images/duanpai/duanpai_0023
+  rotate: true
+  xy: 1227, 21
+  size: 99, 115
+  orig: 158, 152
+  offset: 29, 22
+  index: -1
+images/duanpai/duanpai_0025
+  rotate: true
+  xy: 1344, 25
+  size: 95, 111
+  orig: 158, 152
+  offset: 32, 22
+  index: -1
+images/duanpai/duanpai_0027
+  rotate: true
+  xy: 1457, 34
+  size: 86, 107
+  orig: 158, 152
+  offset: 41, 22
+  index: -1
+images/duanpai/duanpai_0029
+  rotate: true
+  xy: 1672, 33
+  size: 87, 102
+  orig: 158, 152
+  offset: 40, 22
+  index: -1
